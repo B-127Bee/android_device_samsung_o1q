@@ -1,0 +1,5 @@
+# Allow LineageOS Charging Control HAL to toggle MAX77705 hardware bypass charging
+allow hal_lineage_health_default sysfs_batteryinfo:dir r_dir_perms;
+allow hal_lineage_health_default sysfs_batteryinfo:file rw_file_perms;
+allow hal_lineage_health_default sysfs_battery_supply:dir r_dir_perms;
+allow hal_lineage_health_default sysfs_battery_supply:file rw_file_perms;

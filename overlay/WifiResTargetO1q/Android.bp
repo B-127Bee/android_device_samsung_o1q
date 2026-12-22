@@ -1,0 +1,6 @@
+runtime_resource_overlay {
+    name: "WifiResTargetO1q",
+    theme: "WifiResTargetO1q",
+    certificate: "platform",
+    product_specific: true
+}

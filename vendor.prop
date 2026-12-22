@@ -1,0 +1,22 @@
+# Fingerprint (o1q 6.2" 1080x2400 QBT2608 ultrasonic)
+ro.vendor.fingerprint.type=udfps
+ro.vendor.fingerprint.sensor_location=540|1785|114
+ro.vendor.fingerprint.max_enrollments=3
+
+# DisplayPort Alt Mode audio & external display
+vendor.audio.feature.display_port.enable=true
+vendor.wv.oemcrypto.debug.enable_external_display_check=1
+
+# IMS bring-up (open-source ImsStack; remove once carrier config is final)
+persist.dbg.volte_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1
+persist.dbg.allow_ims_off=1
+
+# WiFi
+wifi.aware.interface=wifi-aware0
+
+# NFC (exact o1q SM-G9910 G9910ZCUGHZE1)
+ro.vendor.nfc.info.antposX=35.5
+ro.vendor.nfc.info.antposY=78
+ro.vendor.nfc.info.deviceWidth=71.2
+ro.vendor.nfc.info.deviceHeight=151.7
